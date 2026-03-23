@@ -1,0 +1,97 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background: #f0f0f0;
+  color: #333;
+}
+
+.app {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 20px 40px;
+}
+
+.header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 20px 0;
+  border-bottom: 2px solid #ddd;
+  margin-bottom: 25px;
+}
+
+.header h1 {
+  font-size: 1.8rem;
+  color: #222;
+}
+
+nav {
+  display: flex;
+  gap: 10px;
+}
+
+nav button {
+  padding: 8px 18px;
+  border: 2px solid #e07b39;
+  background: white;
+  color: #e07b39;
+  border-radius: 20px;
+  cursor: pointer;
+  font-size: 0.95rem;
+  transition: all 0.2s;
+}
+
+nav button.activo {
+  background: #e07b39;
+  color: white;
+}
+
+nav button:hover {
+  opacity: 0.85;
+}
+
+.error {
+  background: #ffe0e0;
+  border: 1px solid #e05;
+  padding: 12px 16px;
+  border-radius: 6px;
+  margin-bottom: 15px;
+  color: #900;
+}
+
+.cargando {
+  text-align: center;
+  padding: 30px;
+  color: #777;
+  font-size: 1.1rem;
+}
+
+.btn-ver-mas {
+  display: block;
+  margin: 30px auto 0;
+  padding: 12px 45px;
+  background: #e07b39;
+  color: white;
+  border: none;
+  border-radius: 25px;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+.btn-ver-mas:hover {
+  background: #c8692a;
+}
+
+@media (max-width: 600px) {
+  .header {
+    flex-direction: column;
+    gap: 15px;
+    text-align: center;
+  }
+}
