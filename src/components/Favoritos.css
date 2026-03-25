@@ -1,0 +1,16 @@
+.sin-favoritos {
+  text-align: center;
+  padding: 80px 20px;
+  color: #888;
+}
+
+.sin-favoritos p {
+  font-size: 1.1rem;
+  margin: 8px 0;
+}
+
+.favoritos-titulo {
+  font-size: 1.3rem;
+  margin-bottom: 10px;
+  color: #444;
+}
