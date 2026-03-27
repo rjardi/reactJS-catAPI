@@ -1,0 +1,49 @@
+.filtros {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+  align-items: center;
+  margin-bottom: 20px;
+  padding: 15px;
+  background: white;
+  border-radius: 8px;
+  box-shadow: 0 1px 4px rgba(0, 0, 0, 0.08);
+}
+
+.filtros select {
+  padding: 8px 12px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+  font-size: 0.9rem;
+  cursor: pointer;
+}
+
+.filtros button {
+  padding: 8px 18px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  font-size: 0.9rem;
+  transition: opacity 0.2s;
+}
+
+.filtros button[type='submit'] {
+  background: #e07b39;
+  color: white;
+}
+
+.filtros button[type='button'] {
+  background: #eee;
+  color: #555;
+}
+
+.filtros button:hover {
+  opacity: 0.85;
+}
+
+@media (max-width: 500px) {
+  .filtros {
+    flex-direction: column;
+    align-items: stretch;
+  }
+}
